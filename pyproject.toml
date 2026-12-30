@@ -1,0 +1,4 @@
+[project]
+name = "opensecgate-consumer-fixture"
+version = "0.0.0"
+dependencies = ["requests==2.19.0"]
