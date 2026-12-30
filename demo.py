@@ -1,4 +1,4 @@
 import requests
 
 def fixture():
-    print("Inert synthetic acceptance marker; never executed")
+    return "Corrected inert synthetic fixture; never executed"

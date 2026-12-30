@@ -1,1 +1,1 @@
-OPENSECGATE_SYNTHETIC_MARKER
+Inert test marker removed for the corrected control.
