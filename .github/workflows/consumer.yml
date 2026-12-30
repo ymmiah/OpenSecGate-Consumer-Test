@@ -45,7 +45,7 @@ jobs:
           RULES
       - name: Run reviewed gate
         id: gate
-        uses: ymmiah/OpenSecGate@bfbcce8e9509c86322dc462ffe831ea68a778820
+        uses: ymmiah/OpenSecGate@2160e7353009bfbd0ee142df67864a9b3dc13c2d
         with:
           mode: scan
           project: .
